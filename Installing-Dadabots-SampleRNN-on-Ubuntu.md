@@ -99,3 +99,5 @@ sudo ln -sf /usr/lib/x86_64-linux-gnu/libGL.so.1 /usr/lib/libGL.so.1
 
 conda install pygpu
 ```
+
+This documentation is licensed CC-BY 4.0
