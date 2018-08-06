@@ -1,1 +1,1 @@
-Welcome to the dadabots_sampleRNN wiki!
+[Installing Dadabots SampleRNN on Ubuntu](https://github.com/Cortexelus/dadabots_sampleRNN/wiki/Installing-Dadabots-SampleRNN-on-Ubuntu)
